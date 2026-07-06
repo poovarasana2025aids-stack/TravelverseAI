@@ -1,0 +1,108 @@
+// Tourism Dataset — Ministry of Tourism
+// Covers 2019–2023, multiple destinations, months, categories
+module.exports = [
+  // ── INDIA ──────────────────────────────────────────────────────────────────
+  { country:'India', destination:'Goa',       city:'Panaji',    year:2019, month:'January',   tourists:850000,  revenue:1200, rating:4.5, category:'Beach'         },
+  { country:'India', destination:'Goa',       city:'Panaji',    year:2019, month:'December',  tourists:1200000, revenue:1800, rating:4.5, category:'Beach'         },
+  { country:'India', destination:'Goa',       city:'Panaji',    year:2020, month:'January',   tourists:400000,  revenue:600,  rating:4.4, category:'Beach'         },
+  { country:'India', destination:'Goa',       city:'Panaji',    year:2021, month:'December',  tourists:900000,  revenue:1300, rating:4.5, category:'Beach'         },
+  { country:'India', destination:'Goa',       city:'Panaji',    year:2022, month:'December',  tourists:1100000, revenue:1650, rating:4.5, category:'Beach'         },
+  { country:'India', destination:'Goa',       city:'Panaji',    year:2023, month:'December',  tourists:1400000, revenue:2100, rating:4.6, category:'Beach'         },
+  { country:'India', destination:'Rajasthan', city:'Jaipur',    year:2019, month:'October',   tourists:950000,  revenue:1400, rating:4.6, category:'Heritage'      },
+  { country:'India', destination:'Rajasthan', city:'Jaipur',    year:2020, month:'October',   tourists:350000,  revenue:500,  rating:4.5, category:'Heritage'      },
+  { country:'India', destination:'Rajasthan', city:'Jaipur',    year:2021, month:'October',   tourists:700000,  revenue:1050, rating:4.6, category:'Heritage'      },
+  { country:'India', destination:'Rajasthan', city:'Jaipur',    year:2022, month:'October',   tourists:1050000, revenue:1550, rating:4.6, category:'Heritage'      },
+  { country:'India', destination:'Rajasthan', city:'Jaipur',    year:2023, month:'October',   tourists:1150000, revenue:1700, rating:4.7, category:'Heritage'      },
+  { country:'India', destination:'Kerala',    city:'Kochi',     year:2019, month:'August',    tourists:720000,  revenue:1100, rating:4.7, category:'Nature'        },
+  { country:'India', destination:'Kerala',    city:'Kochi',     year:2020, month:'August',    tourists:280000,  revenue:420,  rating:4.6, category:'Nature'        },
+  { country:'India', destination:'Kerala',    city:'Kochi',     year:2022, month:'August',    tourists:880000,  revenue:1300, rating:4.7, category:'Nature'        },
+  { country:'India', destination:'Kerala',    city:'Kochi',     year:2023, month:'August',    tourists:980000,  revenue:1450, rating:4.8, category:'Nature'        },
+  { country:'India', destination:'Agra',      city:'Agra',      year:2019, month:'November',  tourists:1100000, revenue:1600, rating:4.8, category:'Heritage'      },
+  { country:'India', destination:'Agra',      city:'Agra',      year:2020, month:'November',  tourists:300000,  revenue:450,  rating:4.7, category:'Heritage'      },
+  { country:'India', destination:'Agra',      city:'Agra',      year:2022, month:'November',  tourists:1000000, revenue:1500, rating:4.8, category:'Heritage'      },
+  { country:'India', destination:'Agra',      city:'Agra',      year:2023, month:'November',  tourists:1300000, revenue:1900, rating:4.8, category:'Heritage'      },
+  { country:'India', destination:'Varanasi',  city:'Varanasi',  year:2023, month:'February',  tourists:750000,  revenue:900,  rating:4.6, category:'Heritage'      },
+  { country:'India', destination:'Manali',    city:'Manali',    year:2023, month:'June',      tourists:520000,  revenue:780,  rating:4.5, category:'Nature'        },
+  { country:'India', destination:'Andaman',   city:'Port Blair',year:2023, month:'January',   tourists:430000,  revenue:860,  rating:4.7, category:'Beach'         },
+  // ── FRANCE ─────────────────────────────────────────────────────────────────
+  { country:'France', destination:'Paris',    city:'Paris',     year:2019, month:'June',      tourists:3200000, revenue:8500, rating:4.8, category:'City'          },
+  { country:'France', destination:'Paris',    city:'Paris',     year:2019, month:'September', tourists:2800000, revenue:7400, rating:4.8, category:'City'          },
+  { country:'France', destination:'Paris',    city:'Paris',     year:2020, month:'June',      tourists:800000,  revenue:2100, rating:4.7, category:'City'          },
+  { country:'France', destination:'Paris',    city:'Paris',     year:2021, month:'June',      tourists:1600000, revenue:4200, rating:4.7, category:'City'          },
+  { country:'France', destination:'Paris',    city:'Paris',     year:2022, month:'June',      tourists:2800000, revenue:7200, rating:4.8, category:'City'          },
+  { country:'France', destination:'Paris',    city:'Paris',     year:2023, month:'June',      tourists:3500000, revenue:9200, rating:4.9, category:'City'          },
+  { country:'France', destination:'Nice',     city:'Nice',      year:2023, month:'July',      tourists:1200000, revenue:3100, rating:4.6, category:'Beach'         },
+  { country:'France', destination:'Lyon',     city:'Lyon',      year:2023, month:'May',       tourists:850000,  revenue:2200, rating:4.5, category:'City'          },
+  // ── JAPAN ──────────────────────────────────────────────────────────────────
+  { country:'Japan', destination:'Tokyo',     city:'Tokyo',     year:2019, month:'April',     tourists:2900000, revenue:7800, rating:4.9, category:'City'          },
+  { country:'Japan', destination:'Tokyo',     city:'Tokyo',     year:2020, month:'April',     tourists:500000,  revenue:1300, rating:4.8, category:'City'          },
+  { country:'Japan', destination:'Tokyo',     city:'Tokyo',     year:2021, month:'April',     tourists:700000,  revenue:1900, rating:4.8, category:'City'          },
+  { country:'Japan', destination:'Tokyo',     city:'Tokyo',     year:2022, month:'April',     tourists:2100000, revenue:5600, rating:4.9, category:'City'          },
+  { country:'Japan', destination:'Tokyo',     city:'Tokyo',     year:2023, month:'April',     tourists:3100000, revenue:8400, rating:4.9, category:'City'          },
+  { country:'Japan', destination:'Kyoto',     city:'Kyoto',     year:2019, month:'April',     tourists:1800000, revenue:4500, rating:4.8, category:'Heritage'      },
+  { country:'Japan', destination:'Kyoto',     city:'Kyoto',     year:2023, month:'April',     tourists:2200000, revenue:5800, rating:4.9, category:'Heritage'      },
+  { country:'Japan', destination:'Osaka',     city:'Osaka',     year:2023, month:'March',     tourists:2100000, revenue:5600, rating:4.7, category:'City'          },
+  // ── USA ────────────────────────────────────────────────────────────────────
+  { country:'USA', destination:'New York',    city:'New York',  year:2019, month:'July',      tourists:4200000, revenue:12000,rating:4.7, category:'City'          },
+  { country:'USA', destination:'New York',    city:'New York',  year:2020, month:'July',      tourists:1200000, revenue:3400, rating:4.6, category:'City'          },
+  { country:'USA', destination:'New York',    city:'New York',  year:2021, month:'July',      tourists:2400000, revenue:6800, rating:4.7, category:'City'          },
+  { country:'USA', destination:'New York',    city:'New York',  year:2022, month:'July',      tourists:3800000, revenue:10800,rating:4.7, category:'City'          },
+  { country:'USA', destination:'New York',    city:'New York',  year:2023, month:'July',      tourists:4800000, revenue:14000,rating:4.8, category:'City'          },
+  { country:'USA', destination:'Las Vegas',   city:'Las Vegas', year:2019, month:'March',     tourists:3100000, revenue:9500, rating:4.5, category:'Entertainment' },
+  { country:'USA', destination:'Las Vegas',   city:'Las Vegas', year:2023, month:'March',     tourists:3400000, revenue:10500,rating:4.5, category:'Entertainment' },
+  { country:'USA', destination:'Miami',       city:'Miami',     year:2023, month:'January',   tourists:2200000, revenue:6500, rating:4.6, category:'Beach'         },
+  { country:'USA', destination:'Orlando',     city:'Orlando',   year:2023, month:'July',      tourists:2900000, revenue:8700, rating:4.6, category:'Entertainment' },
+  // ── THAILAND ───────────────────────────────────────────────────────────────
+  { country:'Thailand', destination:'Bangkok', city:'Bangkok',  year:2019, month:'December',  tourists:3800000, revenue:7200, rating:4.6, category:'City'          },
+  { country:'Thailand', destination:'Bangkok', city:'Bangkok',  year:2020, month:'December',  tourists:900000,  revenue:1700, rating:4.5, category:'City'          },
+  { country:'Thailand', destination:'Bangkok', city:'Bangkok',  year:2022, month:'December',  tourists:3200000, revenue:6100, rating:4.6, category:'City'          },
+  { country:'Thailand', destination:'Bangkok', city:'Bangkok',  year:2023, month:'December',  tourists:4200000, revenue:8100, rating:4.7, category:'City'          },
+  { country:'Thailand', destination:'Phuket',  city:'Phuket',   year:2019, month:'January',   tourists:2500000, revenue:5800, rating:4.7, category:'Beach'         },
+  { country:'Thailand', destination:'Phuket',  city:'Phuket',   year:2023, month:'January',   tourists:2800000, revenue:6500, rating:4.7, category:'Beach'         },
+  { country:'Thailand', destination:'Chiang Mai',city:'Chiang Mai',year:2023,month:'November', tourists:1100000, revenue:2600, rating:4.6, category:'Nature'        },
+  // ── ITALY ──────────────────────────────────────────────────────────────────
+  { country:'Italy', destination:'Rome',      city:'Rome',      year:2019, month:'May',       tourists:2600000, revenue:7000, rating:4.8, category:'Heritage'      },
+  { country:'Italy', destination:'Rome',      city:'Rome',      year:2023, month:'May',       tourists:2900000, revenue:7800, rating:4.8, category:'Heritage'      },
+  { country:'Italy', destination:'Venice',    city:'Venice',    year:2023, month:'June',      tourists:1600000, revenue:4200, rating:4.7, category:'Heritage'      },
+  { country:'Italy', destination:'Florence',  city:'Florence',  year:2023, month:'April',     tourists:1400000, revenue:3800, rating:4.8, category:'Heritage'      },
+  { country:'Italy', destination:'Amalfi',    city:'Amalfi',    year:2023, month:'July',      tourists:900000,  revenue:2700, rating:4.8, category:'Beach'         },
+  // ── SPAIN ──────────────────────────────────────────────────────────────────
+  { country:'Spain', destination:'Barcelona', city:'Barcelona', year:2019, month:'July',      tourists:2500000, revenue:6600, rating:4.7, category:'City'          },
+  { country:'Spain', destination:'Barcelona', city:'Barcelona', year:2023, month:'July',      tourists:2700000, revenue:7100, rating:4.7, category:'City'          },
+  { country:'Spain', destination:'Madrid',    city:'Madrid',    year:2023, month:'June',      tourists:2100000, revenue:5500, rating:4.6, category:'City'          },
+  { country:'Spain', destination:'Ibiza',     city:'Ibiza',     year:2023, month:'August',    tourists:1300000, revenue:3900, rating:4.5, category:'Beach'         },
+  // ── UAE ────────────────────────────────────────────────────────────────────
+  { country:'UAE', destination:'Dubai',       city:'Dubai',     year:2019, month:'February',  tourists:3200000, revenue:9800, rating:4.8, category:'City'          },
+  { country:'UAE', destination:'Dubai',       city:'Dubai',     year:2020, month:'February',  tourists:1400000, revenue:4300, rating:4.7, category:'City'          },
+  { country:'UAE', destination:'Dubai',       city:'Dubai',     year:2022, month:'February',  tourists:3000000, revenue:9200, rating:4.8, category:'City'          },
+  { country:'UAE', destination:'Dubai',       city:'Dubai',     year:2023, month:'February',  tourists:3600000, revenue:11000,rating:4.8, category:'City'          },
+  { country:'UAE', destination:'Abu Dhabi',   city:'Abu Dhabi', year:2023, month:'March',     tourists:1400000, revenue:4200, rating:4.6, category:'City'          },
+  // ── MALDIVES ───────────────────────────────────────────────────────────────
+  { country:'Maldives', destination:'Male',   city:'Male',      year:2019, month:'January',   tourists:700000,  revenue:2900, rating:4.9, category:'Beach'         },
+  { country:'Maldives', destination:'Male',   city:'Male',      year:2020, month:'January',   tourists:300000,  revenue:1200, rating:4.8, category:'Beach'         },
+  { country:'Maldives', destination:'Male',   city:'Male',      year:2022, month:'January',   tourists:750000,  revenue:3100, rating:4.9, category:'Beach'         },
+  { country:'Maldives', destination:'Male',   city:'Male',      year:2023, month:'January',   tourists:900000,  revenue:3800, rating:4.9, category:'Beach'         },
+  // ── AUSTRALIA ──────────────────────────────────────────────────────────────
+  { country:'Australia', destination:'Sydney',city:'Sydney',    year:2019, month:'December',  tourists:2200000, revenue:6200, rating:4.7, category:'City'          },
+  { country:'Australia', destination:'Sydney',city:'Sydney',    year:2023, month:'December',  tourists:2400000, revenue:6800, rating:4.7, category:'City'          },
+  { country:'Australia', destination:'Melbourne',city:'Melbourne',year:2023,month:'March',    tourists:1900000, revenue:5400, rating:4.6, category:'City'          },
+  { country:'Australia', destination:'Great Barrier Reef',city:'Cairns',year:2023,month:'August',tourists:1100000,revenue:3300,rating:4.9,category:'Nature'       },
+  // ── SINGAPORE ──────────────────────────────────────────────────────────────
+  { country:'Singapore', destination:'Singapore',city:'Singapore',year:2019,month:'June',    tourists:3100000, revenue:8200, rating:4.8, category:'City'          },
+  { country:'Singapore', destination:'Singapore',city:'Singapore',year:2023,month:'June',    tourists:3400000, revenue:9100, rating:4.8, category:'City'          },
+  // ── SWITZERLAND ────────────────────────────────────────────────────────────
+  { country:'Switzerland', destination:'Zurich',city:'Zurich',  year:2023, month:'July',      tourists:1200000, revenue:4800, rating:4.7, category:'Nature'        },
+  { country:'Switzerland', destination:'Interlaken',city:'Interlaken',year:2023,month:'August',tourists:900000,revenue:3600,rating:4.8,category:'Nature'          },
+  // ── TURKEY ─────────────────────────────────────────────────────────────────
+  { country:'Turkey', destination:'Istanbul', city:'Istanbul',  year:2023, month:'May',       tourists:2800000, revenue:6500, rating:4.7, category:'Heritage'      },
+  { country:'Turkey', destination:'Antalya',  city:'Antalya',   year:2023, month:'July',      tourists:2200000, revenue:5100, rating:4.6, category:'Beach'         },
+  // ── GREECE ─────────────────────────────────────────────────────────────────
+  { country:'Greece', destination:'Santorini',city:'Santorini', year:2023, month:'August',    tourists:1100000, revenue:3300, rating:4.9, category:'Beach'         },
+  { country:'Greece', destination:'Athens',   city:'Athens',    year:2023, month:'June',      tourists:1600000, revenue:4200, rating:4.7, category:'Heritage'      },
+  // ── BRAZIL ─────────────────────────────────────────────────────────────────
+  { country:'Brazil', destination:'Rio de Janeiro',city:'Rio',  year:2023, month:'February',  tourists:2100000, revenue:5200, rating:4.6, category:'Beach'         },
+  { country:'Brazil', destination:'Amazon',   city:'Manaus',    year:2023, month:'July',      tourists:800000,  revenue:2400, rating:4.7, category:'Nature'        },
+  // ── SOUTH AFRICA ───────────────────────────────────────────────────────────
+  { country:'South Africa', destination:'Cape Town',city:'Cape Town',year:2023,month:'January',tourists:1400000,revenue:3800,rating:4.8,category:'City'           },
+  { country:'South Africa', destination:'Kruger Park',city:'Nelspruit',year:2023,month:'July',tourists:700000,revenue:2100,rating:4.9,category:'Nature'           },
+];
